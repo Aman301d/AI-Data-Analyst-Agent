@@ -57,6 +57,15 @@ Rather than being just a chatbot that talks about data, NEXUS AI connects an LLM
 ### 🤖 AI Analyst
 ![AI Analyst](screenshots/ai-analyst.png)
 
+![NEXUS AI Dashboard](AI%20Data%20Analyst%20Agent/screenshots/dashboard.png)
+
+![Dataset Preview](AI%20Data%20Analyst%20Agent/screenshots/dataset-preview.png)
+
+![Analytics Studio](AI%20Data%20Analyst%20Agent/screenshots/analytics-studio.png)
+
+![AI Analyst](AI%20Data%20Analyst%20Agent/screenshots/ai-analyst.png)
+
+
 ## 🚀 What Can NEXUS AI Do?
 
 ### 📂 1. Upload and Work with Your Own Dataset
