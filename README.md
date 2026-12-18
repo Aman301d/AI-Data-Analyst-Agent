@@ -42,6 +42,34 @@ Rather than being just a chatbot that talks about data, NEXUS AI connects an LLM
 > **Don't just ask an AI model about data. Give it the tools to work with the data.**
 
 ---
+## 🖥️ NEXUS AI — Application Showcase
+
+Experience the intelligence, analytics, and interactive capabilities of **NEXUS AI** through the application screenshots below.
+
+### 📊 01. Executive Dashboard
+Get a unified overview of your dataset, key metrics, and analytical insights.
+
+![NEXUS AI Dashboard](AI%20Data%20Analyst%20Agent/screenshots/dashboard.png)
+
+### 🗂️ 02. Dataset Explorer
+Explore uploaded datasets with structured previews, data summaries, and dataset-level insights.
+
+![Dataset Preview](AI%20Data%20Analyst%20Agent/screenshots/dataset-preview.png)
+
+### 📈 03. Analytics Studio
+Transform raw data into meaningful visualizations and interactive analytical insights.
+
+![Analytics Studio](AI%20Data%20Analyst%20Agent/screenshots/analytics-studio.png)
+
+### 🤖 04. AI Analyst
+Interact with your data using natural language and let the AI-powered agent investigate questions, execute analytical tools, and generate intelligent responses.
+
+![AI Analyst](AI%20Data%20Analyst%20Agent/screenshots/ai-analyst.png)
+
+
+
+
+
 
 ## 🖥️ Application Screenshots
 
