@@ -66,34 +66,6 @@ Interact with your data using natural language and let the AI-powered agent inve
 
 ![AI Analyst](AI%20Data%20Analyst%20Agent/screenshots/ai-analyst.png)
 
-
-
-
-
-
-## 🖥️ Application Screenshots
-
-### 📊 Main Dashboard
-![NEXUS AI Dashboard](screenshots/dashboard.png)
-
-### 🗂️ Dataset Preview
-![Dataset Preview](screenshots/dataset-preview.png)
-
-### 📈 Analytics Studio
-![Analytics Studio](screenshots/analytics-studio.png)
-
-### 🤖 AI Analyst
-![AI Analyst](screenshots/ai-analyst.png)
-
-![NEXUS AI Dashboard](AI%20Data%20Analyst%20Agent/screenshots/dashboard.png)
-
-![Dataset Preview](AI%20Data%20Analyst%20Agent/screenshots/dataset-preview.png)
-
-![Analytics Studio](AI%20Data%20Analyst%20Agent/screenshots/analytics-studio.png)
-
-![AI Analyst](AI%20Data%20Analyst%20Agent/screenshots/ai-analyst.png)
-
-
 ## 🚀 What Can NEXUS AI Do?
 
 ### 📂 1. Upload and Work with Your Own Dataset
