@@ -43,21 +43,19 @@ Rather than being just a chatbot that talks about data, NEXUS AI connects an LLM
 
 ---
 
-## 🖥️ Application Showcase
+## 🖥️ Application Screenshots
 
-The interface is designed as a dark, modern analytics workspace under the **NEXUS AI** identity.
+### 📊 Main Dashboard
+![NEXUS AI Dashboard](screenshots/dashboard.png)
 
-| Main Dashboard | Dataset Preview |
-|:---:|:---:|
-| ![NEXUS AI Dashboard](screenshots/dashboard.png) | ![Dataset Preview](screenshots/dataset-preview.png) |
-| *A central workspace for dataset exploration.* | *Inspect the uploaded dataset and its structure.* |
+### 🗂️ Dataset Preview
+![Dataset Preview](screenshots/dataset-preview.png)
 
-| Analytics Studio | AI Data Analyst |
-|:---:|:---:|
-| ![Analytics Studio](screenshots/analytics-studio.png) | ![AI Analyst](screenshots/ai-analyst.png) |
-| *Explore distributions and visual patterns.* | *Ask questions and receive data-grounded analysis.* |
+### 📈 Analytics Studio
+![Analytics Studio](screenshots/analytics-studio.png)
 
----
+### 🤖 AI Analyst
+![AI Analyst](screenshots/ai-analyst.png)
 
 ## 🚀 What Can NEXUS AI Do?
 
